@@ -1,0 +1,27 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《東芳謎》（日本國文學研究資料館藏本） / Transcription of Dongfang mi (National Institute of Japanese Literature copy)",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "catalogue",
+      "title": "東芳謎",
+      "authors": [
+        {
+          "name": "日本國文學研究資料館"
+        }
+      ],
+      "doi": "10.20730/200016616",
+      "url": "https://kokusho.nijl.ac.jp/biblio/200016616"
+    }
+  ]
+}

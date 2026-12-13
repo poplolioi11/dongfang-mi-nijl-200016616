@@ -1,0 +1,15 @@
+canvas	column	after	kind	form	position	certainty	display
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/6	p006-c008	1	uncertain	紅色短畫	欄左側，介於「吾」與「舍」之間，約 x756-772,y578-588	low	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/11	p011-c006	2	dot	小點	「內」字左旁	uncertain	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/12	p012-c012	1	enclosing-circle	墨筆長橢圓圈，自「無」起圍至「王」，圈尾延伸到細註「文」	包圍本欄第2至第4字	high	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/14	p014-c008	0	circle	墨筆手繪橢圓圈，圍住命汝作納言五字	第一字前起筆，環繞全句，約 [798,488,872,751]	certain	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/15	p015-c004	2	圈點	小墨點	「盤」字右下	low	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/21	p021-c006	0	墨筆記號	開口弧圈／鉤	天頭，第1條有字欄上方	確見記號，性質和年代未明	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/24	p024-c008	0	stray-stroke	短橫	「神」字左上方欄頭處	low	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/24	p024-c008	11	stray-stroke	短豎	「驚」「啼」兩字之間的右側	low	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/25	p025-c001	4	ink-dot	、	也字下方欄內空白處，約(1538,1040)	low	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/32	p032-c006	0	ink-mark	手書濃墨團狀勾圈，約x630–693、y504–551	欄首上方天頭邊，框線下	high	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/32	p032-c010	0	deletion-stroke	手書粗墨豎線，約y541–1000，壓住第4欄正文和細註	第4欄欄中縱貫	high	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/43	p043-c012	0	ink-mark	墨筆勾形記號	左頁天頭，第四欄上方	high	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/44	p044-c011	8	possible-punctuation	細小墨點	第一個也字右下，妾字之上	low	
+https://kokusho.nijl.ac.jp/biblio/200016616/canvas/49	p049-c013	0	ink-mark	手繪墨圈	左半葉天頭，約在第四欄上方	記號可見，原刻與否未定	
